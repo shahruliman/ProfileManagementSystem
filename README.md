@@ -1,7 +1,7 @@
 # Profile Management System (CSC584 Individual Assignment 2)
 
 ## Student Information
-* **Student Name:**MUHAMMAD SHAHRUL IMAN BIN KAMAL 
+* **Student Name:** MUHAMMAD SHAHRUL IMAN BIN KAMAL 
 * **Student ID:** 2025382685 
 * **Course:** CSC584 – Enterprise Programming
 
